@@ -3,121 +3,85 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#eee4cf">
+  <meta name="theme-color" content="#f4d7dc">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Ma+Shan+Zheng&display=swap" rel="stylesheet">
-  <title>林品臻｜個人介紹</title>
+  <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Ma+Shan+Zheng&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+  <title>林品臻｜個人介紹・華麗收藏版</title>
   <style>
     :root {
-      --paper: #f2e8d5;
-      --paper-deep: #e5d7bd;
-      --ink: #382d25;
-      --muted: #756454;
-      --olive: #68704b;
-      --rust: #a45238;
-      --line: rgba(56,45,37,.24);
+      --pink:#f4d7dc; --pink2:#eaa9b8; --wine:#762b46; --red:#b94350;
+      --gold:#bd8c3e; --blue:#344f78; --cream:#fff5df; --ink:#382438;
+      --green:#657653;
     }
-    * { box-sizing: border-box; }
+    * { box-sizing:border-box; }
     body {
-      margin: 0;
-      color: var(--ink);
-      background-color: var(--paper);
-      background-image: radial-gradient(rgba(74,54,35,.10) .7px, transparent .7px);
-      background-size: 7px 7px;
-      font-family: "LXGW WenKai TC", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
-      line-height: 1.8;
+      margin:0; color:var(--ink); font-family:"LXGW WenKai TC",sans-serif; line-height:1.8;
+      background-color:var(--pink);
+      background-image:radial-gradient(var(--wine) 1px,transparent 1.5px), repeating-linear-gradient(135deg,rgba(255,255,255,.20) 0 2px,transparent 2px 12px);
+      background-size:19px 19px, auto;
     }
-    .page { width: min(920px, calc(100% - 36px)); margin: 38px auto; }
-    .topline {
-      display: flex; justify-content: space-between; gap: 12px;
-      padding: 10px 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink);
-      color: var(--muted); font-size: .78rem; letter-spacing: .16em;
-    }
-    header {
-      position: relative; overflow: hidden; margin: 22px 0;
-      padding: clamp(34px, 8vw, 76px) clamp(24px, 7vw, 70px);
-      background: var(--paper-deep); border: 1px solid var(--line);
-      box-shadow: 7px 7px 0 rgba(56,45,37,.10);
-    }
-    header::after {
-      content: "✳"; position: absolute; right: 7%; top: 8%;
-      color: var(--rust); font-size: clamp(50px, 9vw, 100px); opacity: .75;
-    }
-    .eyebrow { color: var(--rust); letter-spacing: .28em; font-size: .8rem; }
-    h1 { font-family: "Ma Shan Zheng", "LXGW WenKai TC", serif; margin: 12px 0 4px; font-size: clamp(2.8rem, 8vw, 5.7rem); line-height: 1.12; font-weight: 800; letter-spacing: .08em; }
-    .subtitle { color: var(--muted); letter-spacing: .24em; font-size: .82rem; }
-    .intro { max-width: 560px; margin-top: 24px; }
-    .section-title {
-      display: flex; align-items: center; gap: 14px; margin: 42px 0 18px;
-      font-size: 1.35rem; font-weight: 800; letter-spacing: .12em;
-    }
-    .section-title::after { content: ""; height: 1px; flex: 1; background: var(--line); }
-    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-    .card {
-      min-height: 150px; padding: 22px; border: 1px solid var(--line);
-      background: rgba(255,250,240,.55);
-    }
-    .number { color: var(--rust); font-size: .75rem; letter-spacing: .18em; }
-    .card h3 { margin: 8px 0 5px; font-size: 1.2rem; font-weight: 800; }
-    .card p { margin: 0; color: var(--muted); }
-    .date { color: var(--olive); font-size: 1.45rem; letter-spacing: .08em; }
-    .quote {
-      margin: 34px 0; padding: 20px 24px; border-left: 3px solid var(--olive);
-      color: var(--muted); background: rgba(104,112,75,.08); font-style: italic;
-    }
-    footer { padding: 18px 0 30px; border-top: 1px solid var(--ink); color: var(--muted); text-align: center; font-size: .78rem; letter-spacing: .16em; }
-    @media (max-width: 600px) {
-      .page { margin: 18px auto; }
-      .grid { grid-template-columns: 1fr; }
-      .topline { font-size: .68rem; }
-    }
+    .page { width:min(980px,calc(100% - 30px)); margin:28px auto; position:relative; }
+    .frame { position:relative; padding:clamp(15px,3vw,30px); background:var(--cream); border:5px double var(--gold); outline:2px solid var(--wine); outline-offset:5px; box-shadow:12px 14px 0 rgba(118,43,70,.22); }
+    .frame::before,.frame::after { content:"✦ ❧ ✦ ❧ ✦"; display:block; text-align:center; color:var(--gold); letter-spacing:.45em; font-size:1.1rem; }
+    .topline { display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; padding:8px 14px; margin:14px 0; color:var(--cream); background:var(--wine); border:2px solid var(--gold); font:700 .72rem "Playfair Display",serif; letter-spacing:.18em; }
+    header { position:relative; overflow:hidden; margin:18px 0 28px; padding:clamp(34px,7vw,68px) clamp(20px,6vw,62px); text-align:center; color:var(--cream); background:var(--blue); border:4px double var(--gold); box-shadow:inset 0 0 0 8px rgba(255,245,223,.08); }
+    header::before { content:"❦"; position:absolute; left:3%; top:0; color:var(--gold); font-size:5rem; transform:rotate(-20deg); opacity:.8; }
+    header::after { content:"✹"; position:absolute; right:4%; bottom:-30px; color:var(--pink2); font-size:8rem; opacity:.8; }
+    .eyebrow { color:#f3cb80; letter-spacing:.3em; font-size:.9rem; }
+    h1 { position:relative; z-index:1; margin:12px 0 0; font:clamp(4rem,12vw,7.4rem)/1.15 "Ma Shan Zheng",serif; color:#fff0d1; text-shadow:4px 4px 0 var(--red),7px 7px 0 rgba(0,0,0,.22); letter-spacing:.12em; }
+    .subtitle { position:relative; z-index:1; color:#f3cb80; font:800 .82rem "Playfair Display",serif; letter-spacing:.38em; }
+    .intro { position:relative; z-index:1; max-width:580px; margin:24px auto 0; padding:13px 18px; color:var(--ink); background:var(--cream); border:1px dashed var(--gold); }
+    .seal { position:absolute; z-index:2; right:7%; top:16%; width:66px; height:66px; display:grid; place-items:center; border:3px double var(--cream); border-radius:50%; color:var(--cream); background:var(--red); font-size:1.2rem; transform:rotate(12deg); }
+    .section-title { display:flex; align-items:center; gap:12px; margin:36px 0 17px; color:var(--wine); font:2rem "Ma Shan Zheng",serif; }
+    .section-title::before,.section-title::after { content:""; height:3px; flex:1; background:repeating-linear-gradient(90deg,var(--gold) 0 7px,transparent 7px 11px); }
+    .section-title .number { order:2; font:700 .72rem "Playfair Display",serif; color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+    .card { position:relative; min-height:168px; overflow:hidden; padding:23px; border:3px double var(--gold); background:var(--pink); box-shadow:5px 5px 0 var(--pink2); }
+    .card:nth-child(2n) { background:#e5e8d8; box-shadow:5px 5px 0 #b7c09e; }
+    .card::before { content:"✦"; position:absolute; right:13px; top:3px; color:var(--red); font-size:2rem; }
+    .card::after { content:""; position:absolute; left:0; bottom:0; width:100%; height:7px; background:repeating-linear-gradient(90deg,var(--wine) 0 12px,var(--gold) 12px 24px,var(--blue) 24px 36px); }
+    .number { color:var(--red); font:700 .72rem "Playfair Display",serif; letter-spacing:.18em; }
+    .card h3 { margin:8px 0 5px; color:var(--wine); font-size:1.35rem; font-weight:700; }
+    .card p { margin:0; color:#665363; }
+    .date { color:var(--blue)!important; font:800 1.65rem "Playfair Display",serif; letter-spacing:.05em; }
+    .quote { position:relative; margin:35px 5px 25px; padding:22px 28px; text-align:center; color:var(--cream); background:var(--red); border:4px double var(--gold); font:1.5rem "Ma Shan Zheng",serif; box-shadow:6px 6px 0 var(--pink2); }
+    .quote::before,.quote::after { content:"✧"; position:absolute; top:50%; transform:translateY(-50%); color:#f5d58e; font-size:1.7rem; }
+    .quote::before { left:12px; } .quote::after { right:12px; }
+    .sticker { display:inline-block; margin:12px auto 0; padding:4px 16px; color:var(--wine); background:#f3cb80; border:1px solid var(--gold); transform:rotate(-2deg); font-size:.78rem; letter-spacing:.15em; }
+    footer { margin-top:22px; padding:17px 8px 8px; border-top:3px double var(--gold); color:var(--wine); text-align:center; font:700 .76rem "Playfair Display",serif; letter-spacing:.2em; }
+    @media(max-width:600px) { .page{margin:18px auto}.grid{grid-template-columns:1fr}.seal{width:48px;height:48px;font-size:.9rem;right:5%;top:10%}h1{font-size:4rem}.topline{font-size:.62rem}.quote{font-size:1.2rem} }
   </style>
 </head>
 <body>
   <main class="page">
-    <div class="topline"><span>PERSONAL PROFILE</span><span>EST. 2011 · EDITION 01</span></div>
-    <header>
-      <div class="eyebrow">你好，很高興認識你</div>
-      <h1>林品臻</h1>
-      <div class="subtitle">A LITTLE ABOUT ME</div>
-      <p class="intro">這裡是我的個人小角落。喜歡在遊戲裡探索，也享受親手製作麵包的過程。用自己的步調，慢慢累積每一份成就。</p>
-    </header>
-
-    <section aria-labelledby="about">
-      <h2 class="section-title" id="about">關於我 <span class="number">01</span></h2>
-      <div class="grid">
-        <article class="card">
-          <div class="number">BIRTHDAY</div>
-          <h3>出生年月日</h3>
-          <p class="date">2011.03.06</p>
-        </article>
-        <article class="card">
-          <div class="number">ACHIEVEMENT</div>
-          <h3>值得紀念的成就</h3>
-          <p>曾經拿過獎學金，為自己的努力留下紀錄。</p>
-        </article>
-      </div>
-    </section>
-
-    <section aria-labelledby="likes">
-      <h2 class="section-title" id="likes">我的興趣與專長 <span class="number">02</span></h2>
-      <div class="grid">
-        <article class="card">
-          <div class="number">INTEREST</div>
-          <h3>射擊類遊戲</h3>
-          <p>享受遊戲中的策略、合作與挑戰。</p>
-        </article>
-        <article class="card">
-          <div class="number">SPECIALTY</div>
-          <h3>製作麵包</h3>
-          <p>喜歡揉麵、等待發酵，享受烘焙完成的成就感。</p>
-        </article>
-      </div>
-    </section>
-
-    <div class="quote">「把喜歡的事做好，讓每一天都有一點新的收穫。」</div>
-    <footer>THANK YOU FOR VISITING · 林品臻</footer>
+    <div class="frame">
+      <div class="topline"><span>✦ PERSONAL PROFILE ✦</span><span>VINTAGE SCRAPBOOK · NO. 01</span></div>
+      <header>
+        <div class="eyebrow">❧ 你好，很高興認識你 ❧</div>
+        <h1>林品臻</h1>
+        <div class="subtitle">A LITTLE ABOUT ME</div>
+        <div class="seal">品臻<br>專頁</div>
+        <p class="intro">這裡是我的個人小角落。喜歡在遊戲裡探索，也享受親手製作麵包的過程。用自己的步調，慢慢累積每一份成就。</p>
+        <span class="sticker">✧ THIS IS MY WORLD ✧</span>
+      </header>
+      <section aria-labelledby="about">
+        <h2 class="section-title" id="about"><span class="number">01</span>關於我</h2>
+        <div class="grid">
+          <article class="card"><div class="number">✦ BIRTHDAY ✦</div><h3>出生年月日</h3><p class="date">2011.03.06</p></article>
+          <article class="card"><div class="number">✦ ACHIEVEMENT ✦</div><h3>值得紀念的成就</h3><p>曾經拿過獎學金，為自己的努力留下紀錄。</p></article>
+        </div>
+      </section>
+      <section aria-labelledby="likes">
+        <h2 class="section-title" id="likes"><span class="number">02</span>我的興趣與專長</h2>
+        <div class="grid">
+          <article class="card"><div class="number">✦ INTEREST ✦</div><h3>射擊類遊戲</h3><p>享受遊戲中的策略、合作與挑戰。</p></article>
+          <article class="card"><div class="number">✦ SPECIALTY ✦</div><h3>製作麵包</h3><p>喜歡揉麵、等待發酵，享受烘焙完成的成就感。</p></article>
+        </div>
+      </section>
+      <div class="quote">「把喜歡的事做好，讓每一天都有一點新的收穫。」</div>
+      <footer>✦ THANK YOU FOR VISITING · 林品臻 · MADE WITH CURIOSITY ✦</footer>
+    </div>
   </main>
 </body>
 </html>
