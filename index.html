@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eee4cf">
+  <title>林品臻｜個人介紹</title>
+  <style>
+    :root {
+      --paper: #f2e8d5;
+      --paper-deep: #e5d7bd;
+      --ink: #382d25;
+      --muted: #756454;
+      --olive: #68704b;
+      --rust: #a45238;
+      --line: rgba(56,45,37,.24);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background-color: var(--paper);
+      background-image: radial-gradient(rgba(74,54,35,.10) .7px, transparent .7px);
+      background-size: 7px 7px;
+      font-family: Georgia, "Noto Serif TC", "Songti TC", serif;
+      line-height: 1.7;
+    }
+    .page { width: min(920px, calc(100% - 36px)); margin: 38px auto; }
+    .topline {
+      display: flex; justify-content: space-between; gap: 12px;
+      padding: 10px 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink);
+      color: var(--muted); font-size: .78rem; letter-spacing: .16em;
+    }
+    header {
+      position: relative; overflow: hidden; margin: 22px 0;
+      padding: clamp(34px, 8vw, 76px) clamp(24px, 7vw, 70px);
+      background: var(--paper-deep); border: 1px solid var(--line);
+      box-shadow: 7px 7px 0 rgba(56,45,37,.10);
+    }
+    header::after {
+      content: "✳"; position: absolute; right: 7%; top: 8%;
+      color: var(--rust); font-size: clamp(50px, 9vw, 100px); opacity: .75;
+    }
+    .eyebrow { color: var(--rust); letter-spacing: .28em; font-size: .8rem; }
+    h1 { margin: 12px 0 4px; font-size: clamp(2.8rem, 8vw, 5.7rem); line-height: 1.12; font-weight: 500; }
+    .subtitle { color: var(--muted); letter-spacing: .18em; }
+    .intro { max-width: 560px; margin-top: 24px; }
+    .section-title {
+      display: flex; align-items: center; gap: 14px; margin: 42px 0 18px;
+      font-size: 1.35rem; font-weight: 500; letter-spacing: .12em;
+    }
+    .section-title::after { content: ""; height: 1px; flex: 1; background: var(--line); }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .card {
+      min-height: 150px; padding: 22px; border: 1px solid var(--line);
+      background: rgba(255,250,240,.55);
+    }
+    .number { color: var(--rust); font-size: .75rem; letter-spacing: .18em; }
+    .card h3 { margin: 8px 0 5px; font-size: 1.2rem; font-weight: 500; }
+    .card p { margin: 0; color: var(--muted); }
+    .date { color: var(--olive); font-size: 1.45rem; letter-spacing: .08em; }
+    .quote {
+      margin: 34px 0; padding: 20px 24px; border-left: 3px solid var(--olive);
+      color: var(--muted); background: rgba(104,112,75,.08); font-style: italic;
+    }
+    footer { padding: 18px 0 30px; border-top: 1px solid var(--ink); color: var(--muted); text-align: center; font-size: .78rem; letter-spacing: .16em; }
+    @media (max-width: 600px) {
+      .page { margin: 18px auto; }
+      .grid { grid-template-columns: 1fr; }
+      .topline { font-size: .68rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="topline"><span>PERSONAL PROFILE</span><span>EST. 2011 · EDITION 01</span></div>
+    <header>
+      <div class="eyebrow">你好，很高興認識你</div>
+      <h1>林品臻</h1>
+      <div class="subtitle">A LITTLE ABOUT ME</div>
+      <p class="intro">這裡是我的個人小角落。喜歡在遊戲裡探索，也享受親手製作麵包的過程。用自己的步調，慢慢累積每一份成就。</p>
+    </header>
+
+    <section aria-labelledby="about">
+      <h2 class="section-title" id="about">關於我 <span class="number">01</span></h2>
+      <div class="grid">
+        <article class="card">
+          <div class="number">BIRTHDAY</div>
+          <h3>出生年月日</h3>
+          <p class="date">2011.03.06</p>
+        </article>
+        <article class="card">
+          <div class="number">ACHIEVEMENT</div>
+          <h3>值得紀念的成就</h3>
+          <p>曾經拿過獎學金，為自己的努力留下紀錄。</p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="likes">
+      <h2 class="section-title" id="likes">我的興趣與專長 <span class="number">02</span></h2>
+      <div class="grid">
+        <article class="card">
+          <div class="number">INTEREST</div>
+          <h3>射擊類遊戲</h3>
+          <p>享受遊戲中的策略、合作與挑戰。</p>
+        </article>
+        <article class="card">
+          <div class="number">SPECIALTY</div>
+          <h3>製作麵包</h3>
+          <p>喜歡揉麵、等待發酵，享受烘焙完成的成就感。</p>
+        </article>
+      </div>
+    </section>
+
+    <div class="quote">「把喜歡的事做好，讓每一天都有一點新的收穫。」</div>
+    <footer>THANK YOU FOR VISITING · 林品臻</footer>
+  </main>
+</body>
+</html>
