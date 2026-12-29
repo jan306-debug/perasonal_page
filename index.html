@@ -72,6 +72,19 @@
     .quote { font-family:"LXGW WenKai TC",serif; }
     @media(max-width:1100px) { .page { width:calc(100% - 76px); } }
     @media(max-width:600px) { .page { width:calc(100% - 42px); } .page::before,.page::after { width:10px; font-size:9px; border-width:1px; } .page::before { left:-16px; } .page::after { right:-16px; } }
+  
+    /* Fill the full width with vintage side ornaments */
+    body { overflow-x:hidden; }
+    .page { width:100%; max-width:none; margin:0; padding:12px clamp(18px,3vw,48px); }
+    .page::before,.page::after { top:0; bottom:0; width:clamp(12px,2.3vw,36px); border-radius:0; }
+    .page::before { left:0; }
+    .page::after { right:0; }
+    .frame { min-height:100vh; }
+    @media(max-width:600px) {
+      .page { width:100%; padding:5px 12px; }
+      .page::before,.page::after { width:8px; font-size:7px; }
+      .frame { padding:12px; }
+    }
   </style>
 </head>
 <body>
