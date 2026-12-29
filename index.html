@@ -114,6 +114,28 @@
     @media (prefers-reduced-motion: reduce) {
       .slide-in-left { animation:none; }
     }
+  
+    /* Brighter, warmer Morandi accents */
+    :root {
+      --wine:#526b60; --red:#98745f; --gold:#b49a68;
+      --blue:#647f89; --cream:#f1eadb; --ink:#343b36;
+      --pink:#d8cbb5; --pink2:#c2b59e; --green:#8b9a7c;
+    }
+    body {
+      background-color:#d5d2c2;
+      background-image:
+        radial-gradient(rgba(111,132,111,.48) 1.2px,transparent 1.7px),
+        repeating-linear-gradient(135deg,rgba(255,255,255,.22) 0 2px,transparent 2px 12px);
+    }
+    .page::before,.page::after { background:#60776b; color:#e4d5b7; }
+    header { background:#718993; }
+    .eyebrow,.subtitle { color:#f0dfb8; }
+    h1 { color:#fff1d4; text-shadow:3px 3px 0 #98745f,6px 6px 0 rgba(0,0,0,.16); }
+    .card { background-color:#e8ddc9; }
+    .card:nth-child(2n) { background-color:#dce3d4; }
+    .sticker { background:#e4d4ad; }
+    .quote { background:#98745f; }
+    .topline { background:#526b60; }
   </style>
 </head>
 <body>
