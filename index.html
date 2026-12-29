@@ -51,6 +51,27 @@
     .sticker { display:inline-block; margin:12px auto 0; padding:4px 16px; color:var(--wine); background:#f3cb80; border:1px solid var(--gold); transform:rotate(-2deg); font-size:.78rem; letter-spacing:.15em; }
     footer { margin-top:22px; padding:17px 8px 8px; border-top:3px double var(--gold); color:var(--wine); text-align:center; font:700 .76rem "Playfair Display",serif; letter-spacing:.2em; }
     @media(max-width:600px) { .page{margin:18px auto}.grid{grid-template-columns:1fr}.seal{width:48px;height:48px;font-size:.9rem;right:5%;top:10%}h1{font-size:4rem}.topline{font-size:.62rem}.quote{font-size:1.2rem} }
+  
+    /* Vintage ornamental side borders */
+    .page::before,.page::after {
+      content:"❦  ✦  ❧  ✧  ❦  ✦  ❧  ✧  ❦  ✦  ❧  ✧  ❦  ✦  ❧";
+      position:absolute; top:22px; bottom:22px; width:23px;
+      writing-mode:vertical-rl; text-orientation:upright;
+      display:flex; align-items:center; justify-content:space-around;
+      color:#d6b775; background:#344b43; border:3px double #aa8548;
+      border-radius:12px; font-size:16px; line-height:1; overflow:hidden;
+      box-shadow:2px 3px 0 rgba(48,47,41,.22); pointer-events:none;
+    }
+    .page::before { left:-35px; }
+    .page::after { right:-35px; transform:rotate(180deg); }
+    .frame { background-image:radial-gradient(rgba(170,133,72,.13) 1px,transparent 1px); background-size:13px 13px; }
+    .card { background-image:repeating-linear-gradient(135deg,transparent 0 13px,rgba(170,133,72,.09) 13px 14px); }
+    .card::before { content:"❦"; }
+    .card h3 { border-bottom:1px solid var(--gold); padding-bottom:5px; }
+    .section-title { font-family:"LXGW WenKai TC",serif; }
+    .quote { font-family:"LXGW WenKai TC",serif; }
+    @media(max-width:1100px) { .page { width:calc(100% - 76px); } }
+    @media(max-width:600px) { .page { width:calc(100% - 42px); } .page::before,.page::after { width:10px; font-size:9px; border-width:1px; } .page::before { left:-16px; } .page::after { right:-16px; } }
   </style>
 </head>
 <body>
