@@ -28,6 +28,20 @@
     header { position:relative; overflow:hidden; margin:18px 0 28px; padding:clamp(34px,7vw,68px) clamp(20px,6vw,62px); text-align:center; color:var(--cream); background:var(--blue); border:4px double var(--gold); box-shadow:inset 0 0 0 8px rgba(255,245,223,.08); }
     header::before { content:"❦"; position:absolute; left:3%; top:0; color:var(--gold); font-size:5rem; transform:rotate(-20deg); opacity:.8; }
     header::after { content:"✹"; position:absolute; right:4%; bottom:-30px; color:#b8aa8b; font-size:8rem; opacity:.8; }
+
+    .profile-avatar {
+      position:relative; z-index:2;
+      display:block; width:132px; height:132px; margin:0 auto 18px;
+      object-fit:cover; object-position:center;
+      border:5px double var(--gold); border-radius:50%;
+      outline:3px solid var(--cream); outline-offset:4px;
+      box-shadow:0 5px 14px rgba(0,0,0,.24);
+      background:var(--cream);
+    }
+    @media(max-width:600px) {
+      .profile-avatar { width:112px; height:112px; }
+    }
+
     .eyebrow { color:#f3cb80; letter-spacing:.3em; font-size:.9rem; }
     h1 { position:relative; z-index:1; margin:12px 0 0; font:clamp(4rem,12vw,7.4rem)/1.15 "LXGW WenKai TC",sans-serif; color:#fff0d1; text-shadow:4px 4px 0 var(--red),7px 7px 0 rgba(0,0,0,.22); letter-spacing:.12em; }
     .subtitle { position:relative; z-index:1; color:#f3cb80; font:800 .82rem "Playfair Display",serif; letter-spacing:.38em; }
@@ -144,6 +158,7 @@
     <div class="frame">
       <div class="topline"><span>✦ PERSONAL PROFILE ✦</span><span>VINTAGE SCRAPBOOK · NO. 01</span></div>
       <header>
+        <img class="profile-avatar" src="profile.jpg" alt="林品臻的個人頭像">
         <div class="eyebrow">❧ 你好，很高興認識你 ❧</div>
         <h1>林品臻</h1>
         <div class="subtitle">A LITTLE ABOUT ME</div>
