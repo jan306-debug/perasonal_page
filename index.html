@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4d7dc">
+  <meta name="theme-color" content="#a7afa4">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
@@ -85,6 +85,23 @@
       .page::before,.page::after { width:8px; font-size:7px; }
       .frame { padding:12px; }
     }
+  
+    /* Muted Morandi palette */
+    :root {
+      --pink:#c9c5b8; --pink2:#aaa69b; --wine:#505f58; --red:#806f65;
+      --gold:#a59a80; --blue:#596b73; --cream:#e9e5da; --ink:#353c39;
+      --green:#788579;
+    }
+    body { background-color:#c4c5ba; background-image:radial-gradient(#939b90 1px,transparent 1.5px),repeating-linear-gradient(135deg,rgba(255,255,255,.12) 0 2px,transparent 2px 12px); }
+    .frame { box-shadow:12px 14px 0 rgba(75,83,76,.18); }
+    .page::before,.page::after { color:#d2c6ac; background:#59665e; border-color:var(--gold); }
+    .card { background-color:#ded9cc; box-shadow:5px 5px 0 #aaa69b; }
+    .card:nth-child(2n) { background-color:#d6dcd1; box-shadow:5px 5px 0 #a4afa1; }
+    .card p { color:#4e5752; }
+    .eyebrow,.subtitle { color:#e0d4bb; }
+    h1 { color:#f0e9da; }
+    .sticker { background:#d3c8ae; }
+    .quote::before,.quote::after { color:#ded3b8; }
   </style>
 </head>
 <body>
