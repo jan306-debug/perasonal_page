@@ -102,6 +102,18 @@
     h1 { color:#f0e9da; }
     .sticker { background:#d3c8ae; }
     .quote::before,.quote::after { color:#ded3b8; }
+  
+    /* Animista-style slide-in-left entrance */
+    .slide-in-left {
+      animation: slide-in-left .5s cubic-bezier(.25,.46,.45,.94) both;
+    }
+    @keyframes slide-in-left {
+      from { transform:translateX(-1000px); opacity:0; }
+      to { transform:translateX(0); opacity:1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .slide-in-left { animation:none; }
+    }
   </style>
 </head>
 <body>
@@ -131,7 +143,7 @@
         </div>
       </section>
       <section class="card" style="margin-top:24px;text-align:center"><div class="number">✦ MY MOTTO ✦</div><h3>偏科戰神</h3><p>英文不好，但其他科都很好的偏科戰神。</p></section>
-      <div class="quote">「把喜歡的事做好，讓每一天都有一點新的收穫。」</div>
+      <div class="quote slide-in-left">「把喜歡的事做好，讓每一天都有一點新的收穫。」</div>
       <footer>✦ THANK YOU FOR VISITING · 林品臻 · MADE WITH CURIOSITY ✦</footer>
     </div>
   </main>
